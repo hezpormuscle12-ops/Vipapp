@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Aim Drag FF - Mouse OTG</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#000000">
+</head>
+<body>
+
+  <!-- Tâm ngắm -->
+  <div id="crosshair">
+    <div class="line-h"></div>
+    <div class="line-v"></div>
+    <div class="dot"></div>
+  </div>
+
+  <!-- Nút nổi -->
+  <div id="fab">⚙️</div>
+
+  <!-- Bảng điều khiển -->
+  <div id="panel">
+    <h3>Điều khiển</h3>
+    <label>Kích thước tâm
+      <input type="range" id="size" min="30" max="150" value="70">
+    </label>
+    <label>Độ mờ
+      <input type="range" id="opacity" min="20" max="100" value="100">
+    </label>
+    <label>Màu tâm
+      <input type="color" id="color" value="#ff0000">
+    </label>
+    <p class="hint">🖱️ Kéo chuột để di tâm<br>⌨️ Nhấn <b>H</b> = ẩn/hiện | <b>R</b> = reset</p>
+    <button id="close">Đóng</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
